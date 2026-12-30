@@ -1,37 +1,54 @@
-<div align="center">
+<a href="https://olartgabo.dev"><img src="./assets/header.svg" width="100%" alt="Gabriel Olarte. Bolivia founding engineer and site lead at MCPJam. I build developer tools for AI agents."></a>
 
-<img src="./assets/header.svg" width="100%" alt="Gabriel Olarte — software engineer building agent infrastructure at MCPJam"/>
+<p align="center">
+<a href="https://olartgabo.dev"><b>Portfolio</b></a> &nbsp;·&nbsp;
+<a href="https://olartgabo.dev/about/"><b>About</b></a> &nbsp;·&nbsp;
+<a href="https://olartgabo.dev/for-agents/"><b>Ask your agent about me</b></a> &nbsp;·&nbsp;
+<a href="https://linkedin.com/in/gabriel-olarte-medrano-741aa331a"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+<a href="mailto:olartgabo@gmail.com"><b>Email</b></a>
+</p>
 
-[**Work**](https://olartgabo.dev) &nbsp;·&nbsp; [**LinkedIn**](https://linkedin.com/in/gabriel-olarte-medrano-741aa331a/) &nbsp;·&nbsp; [**Email**](mailto:olartgabo@gmail.com)
+I'm the Bolivia founding engineer and site lead at [MCPJam](https://www.mcpjam.com). I work on the open-source [Inspector](https://github.com/MCPJam/inspector), which developers use to test Model Context Protocol servers and apps. I have [more than 200 merged pull requests](https://github.com/MCPJam/inspector/pulls?q=is%3Apr+author%3Aolartgabo+is%3Amerged) there.
 
-</div>
+I also wrote [VELA](https://github.com/olartgabo/vela), a vector search engine in Rust. It answers [2,577 queries per second](https://github.com/olartgabo/vela/blob/699f5ed9fe871755ee70f2ca8158f75004d2eb45/benchmarks/results-sift1m.md) on one thread over a million SIFT vectors, and a WebAssembly build of it runs the search on [my site](https://olartgabo.dev).
 
-## I build developer tools for AI agents.
+## Work you can open
 
+<p align="center">
+<a href="https://github.com/MCPJam/inspector"><img src="./assets/inspector.svg" width="49%" alt="MCPJam Inspector: one MCP app, tested across AI clients. TypeScript."></a>
+<a href="https://github.com/olartgabo/vela"><img src="./assets/vela.svg" width="49%" alt="VELA: vector search from scratch, in Rust."></a>
+<a href="https://github.com/olartgabo/forma"><img src="./assets/forma.svg" width="49%" alt="FORMA: AI designs checked against real parts. Python."></a>
+<a href="https://github.com/olartgabo/Sendsei"><img src="./assets/sendsei.svg" width="49%" alt="Sendsei: climbing video review, frame by frame. JavaScript."></a>
+<a href="https://github.com/olartgabo/once"><img src="./assets/once.svg" width="49%" alt="Once: record a browser task once, then replay it. TypeScript."></a>
+<a href="https://github.com/olartgabo/design-dna-mcp"><img src="./assets/design-dna.svg" width="49%" alt="Design DNA: any website as a searchable UI library. TypeScript."></a>
+</p>
 
-https://claude.ai/artifact/HN6783bD5ue9A1hENvbsFz#s1
+More: [NetPilot](https://github.com/olartgabo/netpilot) explains why a network policy allows or blocks traffic, [ARGUS](https://github.com/olartgabo/Argus) watches for new MCP servers on AWS, and [boxMouse](https://github.com/olartgabo/boxMouse) turns an Xbox controller into a Windows mouse.
 
-**Software Engineer & Bolivia Founding Engineer at [MCPJam](https://mcpjam.com).** I work on the [open-source Inspector](https://github.com/MCPJam/inspector) and the Model Context Protocol ecosystem. I joined the team after contributing MCP servers independently.
+## Building in Bolivia
 
-Recent merged work includes [SDK test-harness build](https://github.com/MCPJam/inspector/pull/6002), [API error handling](https://github.com/MCPJam/inspector/pull/5747), and [dependency security fixes](https://github.com/MCPJam/inspector/pull/6100). [More contributions →](https://github.com/MCPJam/inspector/pulls?q=is%3Apr+author%3Aolartgabo)
+- Founded the country's first AWS student community, now [1,800+ people on WhatsApp](https://olartgabo.dev/work/community/).
+- Led Bolivia's first [AWS Student Community Day](https://luma.com/r65j1ukn) in October 2026. More than 500 people came.
+- Lead the AWS User Group in Cochabamba. My [Community Level Up proposal](https://claude.ai/artifact/HN6783bD5ue9A1hENvbsFz) won a challenge at the AWS Andean Leadership Summit in Bogotá.
 
-I also founded **Meliorem**, an AI automation studio delivering systems for corporate clients on event-driven AWS infrastructure.
+## Selections
 
-## Things you can inspect
+- **2026:** One of 500 builders Anthropic chose from over 20,000 applicants for its Built with Opus 4.7 hackathon.
+- **2025:** Among Bolivia's top eight national candidates for the International Olympiad in Informatics.
+- **2024:** Invited to the ICPC Latin America regional final while in high school.
 
-| Project | What I'm building |
-| :--- | :--- |
-| **[VELA](https://github.com/olartgabo/vela)** | Vector search written from scratch in **Rust**: HNSW, product quantization, SIMD kernels, persistent storage, and agent memory over MCP. Early-stage systems work. |
-| **[Design DNA MCP](https://github.com/olartgabo/design-dna-mcp)** | Capture websites with Playwright, extract UI patterns with Claude, and search a curated SQLite library through MCP. |
-| **[NetPilot](https://github.com/olartgabo/netpilot)** | A network-policy studio with deterministic ACL evaluation, explainable traffic decisions, and policy-change comparisons. |
-| **[boxMouse](https://github.com/olartgabo/boxMouse)** | An Xbox controller as a Windows mouse, terminal control surface, and window-management remote. Python's standard library and native Windows APIs. |
+<details>
+<summary><b>Connect your agent to my portfolio</b></summary>
+<br>
 
-More system architecture and project context: **[olartgabo.dev](https://olartgabo.dev)**. Agent-readable profile: **[llms.txt](https://olartgabo.dev/llms.txt)**.
+The portfolio has a read-only MCP server with my projects, timeline and sources:
 
-## How I work
+```bash
+claude mcp add --transport http gabriel-olarte https://olartgabo.dev/mcp
+```
 
-I move between the interface and the system behind it: TypeScript and React for developer tools, Rust for search infrastructure, Python for automation, and AWS for application delivery. Competitive programming shaped how I reason about algorithms and constraints; client work made deployment and maintenance part of the job.
+[Setup for Cursor, VS Code and other clients](https://olartgabo.dev/for-agents/) · [llms.txt](https://olartgabo.dev/llms.txt)
 
-I founded the AWS Cloud Club at UPB and help build the student AWS community in Bolivia. I'm studying Systems Engineering at Universidad Privada Boliviana.
+</details>
 
-**Cochabamba, Bolivia · UTC−4.** Open to conversations about developer tools, agent infrastructure, and software for LATAM.
+<sub>Cochabamba, Bolivia · UTC−4 · Español, English, Deutsch</sub>
